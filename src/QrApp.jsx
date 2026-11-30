@@ -8,7 +8,7 @@ const isLocalLoopback =
 const DEFAULT_QR_URL =
   typeof window !== 'undefined' && !isLocalLoopback
     ? new URL('./', window.location.href).toString()
-    : '';
+    : 'https://brookesautomation.vercel.app/';
 
 export default function QrApp() {
   const [targetUrl, setTargetUrl] = useState(DEFAULT_QR_URL);

@@ -1,4 +1,12 @@
 import React, { useState } from 'react';
+import QRCode from 'react-qr-code';
+
+const LIVE_PAGE_URL =
+  typeof window !== 'undefined' &&
+  window.location.hostname !== '127.0.0.1' &&
+  window.location.hostname !== 'localhost'
+    ? new URL('./', window.location.href).toString()
+    : 'https://brookesautomation.vercel.app/';
 
 const CAPABILITIES = [
   {
@@ -116,6 +124,31 @@ export default function App() {
             Note: If our main website is temporarily offline for updates, please reach us
             directly on <strong>0803 835 3725</strong>.
           </p>
+        </section>
+
+        {/* QR Code on Page */}
+        <section className="share-qr-section" aria-label="QR Code">
+          <h2 className="section-label">QR Code</h2>
+          <div className="share-qr-card">
+            <div className="share-qr-box">
+              <QRCode
+                value={LIVE_PAGE_URL}
+                size={132}
+                level="H"
+                fgColor="#05093B"
+                bgColor="#FFFFFF"
+              />
+            </div>
+            <div className="share-qr-info">
+              <div className="share-qr-title">Scan to open or share this page</div>
+              <p className="share-qr-sub">
+                Point any phone camera at this code to open Brookes Automation details, services, and direct contact.
+              </p>
+              <a href="./qr" className="share-qr-link">
+                Download print QR ↗
+              </a>
+            </div>
+          </div>
         </section>
 
         <footer className="footer">
