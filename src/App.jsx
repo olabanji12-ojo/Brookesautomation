@@ -51,7 +51,7 @@ export default function App() {
 
         {/* Company Overview */}
         <section className="hero">
-          <p className="eyebrow">Automation · Sound Engineering</p>
+          <p className="eyebrow">Brookes Automation</p>
           <h1 className="headline">
             Engineering precision for industry, automation, and sound.
           </h1>
