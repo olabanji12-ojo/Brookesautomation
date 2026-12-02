@@ -61,7 +61,7 @@ export default function App() {
         <section className="hero">
           <p className="eyebrow">Brookes Automation</p>
           <h1 className="headline">
-            Engineering precision for industry, automation, and sound.
+            Engineering precision for industry, automation, and sound systems.
           </h1>
           <p className="lead">
             Brookes Automation is an engineering solutions provider delivering
